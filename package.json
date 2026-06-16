@@ -9,7 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^0.104.2",
+    "@monaco-editor/react": "^4.7.0",
     "next": "16.2.9",
+    "pyodide": "^314.0.0",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
